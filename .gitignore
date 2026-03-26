@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Base de datos
+*.db
+
+# Entornos virtuales
+venv/
+env/
+
+# Archivos temporales
+*.log
+*.zip
